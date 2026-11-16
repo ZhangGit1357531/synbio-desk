@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-09T08:00:45.141Z",
+  "generatedAt": "2026-11-16T08:01:47.104Z",
   "source": "Crossref + bioRxiv public APIs",
   "verified": true,
   "rejectedSources": [],
   "articles": [
     {
-      "id": "crossref-1552-4450-42",
+      "id": "crossref-1552-4450-55",
       "journal": "Nature Chemical Biology",
       "title": "Biosynthetic allene and alkyne formation by enzymatic prenyl demethylation",
       "abstract": "Abstract Allenes and alkynes are versatile functional groups in chemical biology and drug discovery. However, how nature biosynthetically installs them in natural products, especially allenes, remains poorly understood. Here we uncovered that allenes and alkynes can be formed enzymatically through oxidative C( sp 2 )-demethylation of the common five-carbon prenyl group. Two fungal cytochrome P450 monooxygenases, PpnB and NseB, from the penipratynolene and sinuxylamide biosynthetic pathways, respectively, were shown to catalyze oxidative removal of a C( sp 2 )-methyl group in O -prenyl l -tyrosine to afford O -homoallenyl l -tyrosine and O -but-2-ynyl l -tyrosine, respectively. Combining density functional theory calculations and biochemical assays with isotopically labeled substrates, a mechanism involving selective C–C bond cleavage followed by product-determining hydrogen atom abstraction is presented. An additional P450 enzyme from the penipratynolene pathway, PpnD, acts as an oxidative isomerase that converts the four-carbon terminal allene into a terminal alkyne. This sophisticated enzymatic editing strategy to install allene and alkyne expands the catalytic repertoire of P450 enzymes.",
@@ -18,7 +18,7 @@
       "doi": "10.1038/s41589-026-02323-w"
     },
     {
-      "id": "crossref-1552-4450-50",
+      "id": "crossref-1552-4450-63",
       "journal": "Nature Chemical Biology",
       "title": "Pyridoxal-phosphate-dependent biosynthesis of aminovaleramide by AvaS in tRNA",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -31,7 +31,7 @@
       "doi": "10.1038/s41589-026-02303-0"
     },
     {
-      "id": "crossref-1755-4330-60",
+      "id": "crossref-1755-4330-66",
       "journal": "Nature Chemistry",
       "title": "Nitrene generation and transfer for unnatural biosynthesis in living cells",
       "abstract": "Abstract Synthetic biology has enabled the production of natural and unnatural products from inexpensive sustainable feedstocks. Yet, the scope of available products has been limited largely to compounds accessible from nature’s chemical reactions. Evolved enzymes can catalyse reactions of unnatural substrates or reactions not found in nature but often require the addition of synthetic reagents to purified enzymes or to resting cells containing those enzymes. Here we show that chemical reactions of metabolic intermediates produced intracellularly in living cells can include intermolecular nitrene transfers. The biosynthesis of N -acetoxyanilines, in combination with the generation and transfer of N -aryl nitrene intermediates from them catalysed by a cytochrome P450, generates amino alcohols, diamines, diarylamines and aminoalkyl arenes from simple carbon feedstocks. These products—common substructures of pharmaceuticals and agrochemicals—are challenging to synthesize by standard organic chemistry and were produced from inexpensive, renewable feedstocks. Evolution of the enzymes in this pathway showed that titres can be increased by engineering and that the products can be synthesized with high enantioselectivity.",
@@ -44,20 +44,33 @@
       "doi": "10.1038/s41557-026-02224-4"
     },
     {
-      "id": "crossref-0002-7863-35",
+      "id": "crossref-0002-7863-85",
       "journal": "JACS",
-      "title": "Revised Biosynthetic Pathway of Alnumycin Involves a Complex Interplay of Redox Reactions, Stereoisomerization, and an Atypical DUF6081 Isomerase",
-      "abstract": "Abstract Alnumycin A is an antimicrobial natural product distinguished by an unusual 1,3-dioxane moiety attached to an aromatic polyketide core. While previous studies had established that d-ribose serves as the precursor to the 1,3-dioxane and its attachment to the aromatic ring system is catalyzed by a C-glycoside synthase, less is known about its subsequent transformation. Aln6 is a member of the domain of unknown function (DUF) 6081 protein family and was previously annotated as a cofactor-free oxidase. Herein, Aln6 is shown to catalyze a redox-neutral isomerization that converts the ribose moiety to a fused furan-dioxolane via an unprecedented rearrangement mechanism. Aln4 subsequently catalyzes an NADPH-dependent reductive ring-opening of the furan, setting the stage for nonenzymatic rearrangement of the dioxolane that produces the 1,3-dioxane structure and explains the stereochemical diversity of alnumycin A observed in vivo. Together, these findings not only revise the established view of the late-stage biosynthesis of alnumycin A but also redefine the chemistry of Aln6, expanding the catalytic repertoire of the DUF6081 family beyond canonical oxidative reactions.",
+      "title": "Effects of Chemically Activated L-Nucleotides on Nonenzymatic RNA Copying",
+      "abstract": "Abstract It has long been known that L-nucleotides inhibit the nonenzymatic copying of D-RNA templates, suggesting that nucleotide homochirality must have been attained before the emergence of RNA replication and the Origin of Life. Recent advances in nonenzymatic RNA copying, including the use of 2-aminoimidazole–activated monomers, and the elucidation of a reaction mechanism involving 2-aminoimidazolium-bridged dinucleotides, have inspired us to revisit the effects of L-nucleotides on the copying of D-RNA. We find that 2-AI-activated D- and L-nucleotides form heterochiral bridged dinucleotides at a slightly faster rate than homochiral bridged dinucleotides. 2-AI-bridged homochiral L/L dinucleotides bind D-RNA primer-template complexes with a higher Km than D/D bridged dinucleotides and lead to much slower D-RNA primer extension. Heterochiral bridged dinucleotides can bind surprisingly well to D-RNA primer-template complexes but react slowly, leading to competitive inhibition. X-ray crystallography reveals that L-nucleotides bind to the template by standard base pairing, but that the reactive phosphate is not in a productive orientation for phosphodiester bond formation. Even more strikingly, an L-nucleotide at the 3′ end of a D-RNA primer is a chain terminator. X-ray crystallography shows that the 3′-hydroxyl of the terminal L-nucleotide faces away from the phosphate of the incoming reactive substrate, explaining the failure of continued primer extension. We also show that L-nucleotides can be incorporated in a D-RNA stem-loop via loop-closing ligation, removing them from the replicating pool. Together, our results provide a kinetic and structural framework for understanding why a high level, if not complete, homochirality is required for nonenzymatic RNA replication.",
+      "topic": "rna",
+      "topicLabel": "RNA / DNA",
+      "score": 78,
+      "date": "2026-11-9",
+      "authors": "Jahmyl Essex · Xiwen Jia · Jian Zhang",
+      "url": "https://doi.org/10.1021/jacs.6c14723",
+      "doi": "10.1021/jacs.6c14723"
+    },
+    {
+      "id": "crossref-0002-7863-37",
+      "journal": "JACS",
+      "title": "A Molybdoenzyme Mediates Carbon–Sulfur Bond Making and Breaking in Ergothioneine Biosynthesis",
+      "abstract": "Abstract The molybdopterin-dependent ergothioneine synthase (MES) from Caldithrix abyssi is the first molybdoenzyme known to catalyze the formation of carbon–sulfur bonds. To complete its catalytic cycle, this bifunctional enzyme desulfurates l-cysteine at a pyridoxal 5′-phosphate binding site and transfers the harvested sulfur atom (S0) to the molybdenum center of a bis-molybdopterin guanine dinucleotide cofactor more than 50 Å away. Subsequently, the sulfurated Mo-center transfers the labile sulfur atom onto the imidazole ring of Nα-trimethyl histidine (TMH). Combining experimental observations from cryo-electron microscopy, X-ray crystallography, X-ray absorption spectroscopy, sequence-activity correlation, and substrate-specificity studies, we delineate the structural basis for long-distance sulfur transfer via a persulfide relay, the identity of the imidazole sulfurating species, and key sequence motifs that are indispensable for activity. Furthermore, the reversibility of MES-mediated sulfurization of TMH under physiological conditions suggests that ergothioneine may serve as a soluble reservoir of oxidizing equivalents, supporting anaerobic metabolism in deep-branching bacteria such as C. abyssi.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
       "score": 78,
-      "date": "2026-11-5",
-      "authors": "Daan Ren · Yu-Hsuan Lee · Hung-wen Liu",
-      "url": "https://doi.org/10.1021/jacs.6c09857",
-      "doi": "10.1021/jacs.6c09857"
+      "date": "2026-11-12",
+      "authors": "Gladwin Suryatin Alim · Roman P. Jakob · Seseg B. Bolotova",
+      "url": "https://doi.org/10.1021/jacs.6c14677",
+      "doi": "10.1021/jacs.6c14677"
     },
     {
-      "id": "crossref-0021-9258-74",
+      "id": "crossref-0021-9258-85",
       "journal": "Journal of Biological Chemistry",
       "title": "Functional differences of two homologous enzymes for LacdiNAc biosynthesis: B4GALNT3 and B4GALNT4",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -70,7 +83,7 @@
       "doi": "10.1016/j.jbc.2026.113729"
     },
     {
-      "id": "crossref-1755-4330-38",
+      "id": "crossref-1755-4330-44",
       "journal": "Nature Chemistry",
       "title": "De novo synthesis of threofuranoses via a triple-carbonylation cascade of aldehydes",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -83,7 +96,7 @@
       "doi": "10.1038/s41557-026-02258-8"
     },
     {
-      "id": "crossref-1545-7885-85",
+      "id": "crossref-1545-7885-96",
       "journal": "Nature Structural & Molecular Biology",
       "title": "MucD regulates alginate biosynthesis through the proteolytic control of AlgX and AlgK in Pseudomonas aeruginosa",
       "abstract": "Pseudomonas aeruginosa is an opportunistic human pathogen capable of infecting a wide range of tissues and organs. Its persistence during chronic infection is strongly associated with biofilm formation, which depends on extracellular polysaccharides such as alginate. The HtrA-like periplasmic serine protease MucD is a key regulator of bacterial virulence, stress response, and alginate production, yet its molecular mechanism has remained largely unclear. Here, we discovered the alginate acetylation and export proteins AlgX and AlgK as MucD substrates, and characterized their degradation by mass spectrometry and bioinformatic analysis. We further determined the cryo-EM structure of MucD bound to an AlgK-derived substrate peptide, offering atomic insights into MucD oligomerization assembly, substrate recognition, and specificity. Together with structure-guided mutagenesis and biochemical assays, our results revealed that MucD proteolytic activity is governed by an equilibrium between a resting 12-mer and an active trimer. Crucially, we demonstrate that MucD represses alginate biosynthesis post-translationally, in addition to its previously implicated role in transcriptional regulation. These findings define a distinct activation mechanism and regulatory function for MucD and provide new insight into bacterial HtrA-like serine proteases.",
@@ -96,7 +109,7 @@
       "doi": "10.1371/journal.pbio.3003985"
     },
     {
-      "id": "crossref-1433-7851-19",
+      "id": "crossref-1433-7851-88",
       "journal": "Angewandte Chemie",
       "title": "De Novo Synthesis of a Highly Strained and Twisted Imide‐Bridged Bicyclic Scaffold",
       "abstract": "ABSTRACT Embedding functional motifs into bridged scaffolds is a powerful strategy for molecular recognition and drug design, yet imide‐bridged medium‐ring systems have remained synthetically inaccessible. Here, we report an expedient de novo synthesis of imidebridged bicyclo[4.3.1]decane scaffolds, featuring a highly strained anti ‐Bredt olefin and a twisted seven‐membered imide ring, with excellent diastereoselectivity (&gt;20:1 dr). The one‐pot, palladium‐catalyzed sequential reaction of isocyanides with allenyl butenoates proceeds with complete atom economy and high bond‐forming efficiency. Mechanistic studies reveal that efficient leaving‐group recapture and a highly reactive inverse‐electron‐demand type II intramolecular Diels–Alder (IMDA) reaction are both critical to this transformation. Notably, these unprecedented products display promising antiproliferative activity against a panel of cancer cell lines, highlighting their potential for antitumor drug discovery.",
@@ -109,20 +122,7 @@
       "doi": "10.1002/anie.8236861"
     },
     {
-      "id": "crossref-2041-1723-63",
-      "journal": "Nature Communications",
-      "title": "Effective enzyme engineering through modeling kinetic parameter changes upon mutations with geometric deep learning",
-      "abstract": "Publisher record available. Open the article page for the full abstract.",
-      "topic": "molecule",
-      "topicLabel": "Molecular synthesis",
-      "score": 75,
-      "date": "2026-11-5",
-      "authors": "Qianmu Yuan · Mingming Zhu · Pei Xu",
-      "url": "https://doi.org/10.1038/s41467-026-79287-x",
-      "doi": "10.1038/s41467-026-79287-x"
-    },
-    {
-      "id": "crossref-1552-4450-5",
+      "id": "crossref-1552-4450-18",
       "journal": "Nature Chemical Biology",
       "title": "Biosynthetic tailoring of polyene antifungals",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -138,19 +138,11 @@
   "preprints": [
     {
       "num": "01",
-      "title": "Amino Acids in the RSSY Motif of Lipoyl Synthase Control Substrate Binding and Reactivity",
-      "meta": "bioRxiv · 2026-07-12",
+      "title": "Cell-resolved transcriptional responses during heat-induced coral bleaching and recovery",
+      "meta": "bioRxiv · 2026-07-19",
       "topic": "molecule",
-      "url": "https://doi.org/10.64898/2026.05.25.727706",
-      "doi": "10.64898/2026.05.25.727706"
-    },
-    {
-      "num": "02",
-      "title": "Conserved transcriptional plasticity, not local adaptation, dominates early climate responses across wild and cultivated apple",
-      "meta": "bioRxiv · 2026-07-12",
-      "topic": "molecule",
-      "url": "https://doi.org/10.64898/2026.01.15.698562",
-      "doi": "10.64898/2026.01.15.698562"
+      "url": "https://doi.org/10.64898/2026.07.18.739195",
+      "doi": "10.64898/2026.07.18.739195"
     }
   ]
 }
