@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-23T09:08:26.015Z",
+  "generatedAt": "2026-11-30T09:54:10.143Z",
   "source": "Crossref + bioRxiv public APIs",
   "verified": true,
   "rejectedSources": [],
   "articles": [
     {
-      "id": "crossref-1552-4450-57",
+      "id": "crossref-1552-4450-70",
       "journal": "Nature Chemical Biology",
       "title": "Biosynthetic allene and alkyne formation by enzymatic prenyl demethylation",
       "abstract": "Abstract Allenes and alkynes are versatile functional groups in chemical biology and drug discovery. However, how nature biosynthetically installs them in natural products, especially allenes, remains poorly understood. Here we uncovered that allenes and alkynes can be formed enzymatically through oxidative C( sp 2 )-demethylation of the common five-carbon prenyl group. Two fungal cytochrome P450 monooxygenases, PpnB and NseB, from the penipratynolene and sinuxylamide biosynthetic pathways, respectively, were shown to catalyze oxidative removal of a C( sp 2 )-methyl group in O -prenyl l -tyrosine to afford O -homoallenyl l -tyrosine and O -but-2-ynyl l -tyrosine, respectively. Combining density functional theory calculations and biochemical assays with isotopically labeled substrates, a mechanism involving selective C–C bond cleavage followed by product-determining hydrogen atom abstraction is presented. An additional P450 enzyme from the penipratynolene pathway, PpnD, acts as an oxidative isomerase that converts the four-carbon terminal allene into a terminal alkyne. This sophisticated enzymatic editing strategy to install allene and alkyne expands the catalytic repertoire of P450 enzymes.",
@@ -18,20 +18,20 @@
       "doi": "10.1038/s41589-026-02323-w"
     },
     {
-      "id": "crossref-2041-1723-22",
+      "id": "crossref-2041-1723-21",
       "journal": "Nature Communications",
-      "title": "Biosynthesis of iboga alkaloids",
-      "abstract": "Abstract Tabernanthe iboga (iboga) is the source of voacangine, which is widely used as a semi-synthetic starting material for the anti-addiction agent ibogaine. Despite extensive investigation of voacangine biosynthesis, production of this compound cannot be reconstituted in a heterologous host, suggesting that one or more enzymes required for biosynthesis are missing. Additionally, T. iboga produces ibophyllidine, a pyrroloindole alkaloid that utilizes the same upstream precursor as voacangine, but is a member of a structurally distinct alkaloid class. Here we use bulk and single cell gene expression from leaf and root tissue to identify the unknown enzymes from these two pathways. We identify two additional enzymes that enable biosynthesis of voacangine in a heterologous host. The missing enzymes includes a pathogenesis-related (PR)10 family protein that likely catalyzes cyclization of a transient intermediate. Careful analysis of gene expression profiles in leaf and root also enabled the discovery of four additional enzymes that convert an upstream intermediate to ibophyllidine. This work reveals the chemical logic that generates two distinct alkaloid scaffolds in this important medicinal plant.",
+      "title": "Crystal structures of tetraketide synthase reveal the mechanistic basis for partitioning products in cannabinoid biosynthesis",
+      "abstract": "Abstract Tetraketide synthase (TKS), a plant type III polyketide synthase, catalyzes the iterative condensation of hexanoyl-CoA and three malonyl-CoAs to generate a linear tetraketide-CoA that is cyclized to olivetolic acid (OA), an essential intermediate in cannabinoid biosynthesis. TKS also produces abundant tri- and tetraketide lactones that divert flux from OA. Here, we report crystal structures of TKS in complex with mono-, di-, tri-, and tetraketide intermediates that reflect relevant catalytic states in substrate loading, chain elongation, and cyclization. Met187 acts as a dynamic steric gate governing substrate tolerance and elongation, while adjacent residues maintain intermediates in an extended, linear conformation. Ser332-mediated interactions promote lactonization through C5-O-C1 ring closure, implicating lactonization as an enzyme-controlled process. Recapture-versus-release of the tetraketide intermediate determines whether linear or cyclized products are formed. These findings establish a framework for engineering TKS variants with improved OA production and advance chemoenzymatic methods for producing cannabinoids and structurally diverse polyketides.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
       "score": 81,
-      "date": "2026-11-21",
-      "authors": "Moonyoung Kang · Mohamed Omar Kamileen · Yoko Nakamura",
-      "url": "https://doi.org/10.1038/s41467-026-79750-9",
-      "doi": "10.1038/s41467-026-79750-9"
+      "date": "2026-11-27",
+      "authors": "Kristofer R. Gonzalez-DeWhitt · Cameron W. Flowers · Natalia Ermolova",
+      "url": "https://doi.org/10.1038/s41467-026-79495-5",
+      "doi": "10.1038/s41467-026-79495-5"
     },
     {
-      "id": "crossref-0002-7863-14",
+      "id": "crossref-0002-7863-90",
       "journal": "JACS",
       "title": "A Cryptic Cytochrome P450 Radical Cyclase Catalyzes Naphthalene-Ring Closure in Rifamycin Biosynthesis",
       "abstract": "Abstract The enzymatic assembly of the 8-hydroxynaphthalene chromophore in rifamycins presents a classic biosynthetic paradox: the off-PKS precursor, prorifamycin A (1a), readily suffers nonenzymatic deoxygenative collapse in solution into the aberrant product 8-deoxynaphthoquinones. Here, using in cellulo genetic manipulation, stepwise pathway reconstitution, in vitro enzymatic assays, molecular docking, and DFT calculations, we identified Rif-Orf0 to be a cytochrome P450 radical cyclase. Rif-Orf0 converted 1a to the 8-hydroxy-7,8-dihydronaphthalenoid intermediate prorifamycin B (1b) through a low-barrier biradical cyclization, and the RifS/RifT dehydrogenase pair rapidly captured and oxidatively aromatized 1b to 34a-deoxyrifamycin W (2). This Rif-Orf0 and RifS/RifT enzymatic cascade outcompeted the spontaneous deoxygenative shunting that afforded 8-deoxynaphthalene-type rifamycins, thereby enforcing the production of 8-hydroxynaphthalenoid rifamycins. This study expanded the catalytic repertoire of cytochrome P450 enzymes and resolved a long-standing question in rifamycin biosynthesis by characterizing how tailoring enzymes canalized reactive intermediates from spontaneous reactions toward defined natural product architectures.",
@@ -44,7 +44,7 @@
       "doi": "10.1021/jacs.6c17690"
     },
     {
-      "id": "crossref-0002-7863-20",
+      "id": "crossref-0002-7863-96",
       "journal": "JACS",
       "title": "Elucidation of the Final Step in the Biosynthesis of Bacillithiol Reveals tRNA-Dependent Ligation of Cysteine",
       "abstract": "Abstract Bacillithiol is a physiologically significant low-molecular-weight thiol that contributes to the maintenance of redox homeostasis in most Gram-positive bacteria. While the biosynthesis of its sugar scaffold (GlcN-Mal) has been established, the final cysteine–transfer reaction remains unresolved. In this study, a chemical synthesis of bacillithiol and the GlcN-Mal intermediate is achieved in order to characterize the cysteine incorporation reaction catalyzed by BshC, which is encoded outside the bacillithiol biosynthetic gene cluster. Our results show that BshC requires cysteinyl-tRNA derived from the translational machinery to mediate amide bond formation with the sugar scaffold. In fact, BshC appears to be the first characterized enzyme that utilizes tRNA for carboxylate activation during amide bond ligation between the cysteinyl-tRNA electrophile and a nucleophilic substrate outside of ribosomal protein synthesis. Further analysis reveals that BshC exhibits selectivity with regard to both the stereochemistry of malate and the aminoacyl-tRNA donor, likely reflecting precise substrate binding and tRNA recognition. Collectively, this study completes the biosynthetic description of bacillithiol and reveals a rare tRNA-dependent amidation reaction in thiol metabolism that underpins bacterial redox homeostasis.",
@@ -57,7 +57,7 @@
       "doi": "10.1021/jacs.6c22378"
     },
     {
-      "id": "crossref-1552-4450-65",
+      "id": "crossref-1552-4450-78",
       "journal": "Nature Chemical Biology",
       "title": "Pyridoxal-phosphate-dependent biosynthesis of aminovaleramide by AvaS in tRNA",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -70,7 +70,7 @@
       "doi": "10.1038/s41589-026-02303-0"
     },
     {
-      "id": "crossref-1755-4330-71",
+      "id": "crossref-1755-4330-79",
       "journal": "Nature Chemistry",
       "title": "Nitrene generation and transfer for unnatural biosynthesis in living cells",
       "abstract": "Abstract Synthetic biology has enabled the production of natural and unnatural products from inexpensive sustainable feedstocks. Yet, the scope of available products has been limited largely to compounds accessible from nature’s chemical reactions. Evolved enzymes can catalyse reactions of unnatural substrates or reactions not found in nature but often require the addition of synthetic reagents to purified enzymes or to resting cells containing those enzymes. Here we show that chemical reactions of metabolic intermediates produced intracellularly in living cells can include intermolecular nitrene transfers. The biosynthesis of N -acetoxyanilines, in combination with the generation and transfer of N -aryl nitrene intermediates from them catalysed by a cytochrome P450, generates amino alcohols, diamines, diarylamines and aminoalkyl arenes from simple carbon feedstocks. These products—common substructures of pharmaceuticals and agrochemicals—are challenging to synthesize by standard organic chemistry and were produced from inexpensive, renewable feedstocks. Evolution of the enzymes in this pathway showed that titres can be increased by engineering and that the products can be synthesized with high enantioselectivity.",
@@ -83,46 +83,20 @@
       "doi": "10.1038/s41557-026-02224-4"
     },
     {
-      "id": "crossref-0002-7863-63",
+      "id": "crossref-0002-7863-32",
       "journal": "JACS",
-      "title": "Elucidation of a ThiF-Like Enzyme-Mediated Biosynthetic Pathway for Scalemic N -Acyl Amides with Antiangiogenic Activity",
-      "abstract": "Abstract Chirality is a defining feature of natural products, yet the biosynthetic origins of scalemic metabolites remain poorly understood, particularly in bacteria. Here, we report the discovery of stereochemically diversified N-acyl amides from the marine bacterium Pseudovibrio denitrificans. We show that these metabolites, existing in racemic, scalemic, and enantiopure forms, are synthesized via a stepwise transformation-and-trapping pathway mediated by PdfB, a standalone ThiF-family adenylyltransferase. PdfB generates a transient, electrophilic oxazolone intermediate that undergoes spontaneous racemization, acting as a synthetic hub for nucleophilic attack. Furthermore, we demonstrate that these N-acyl amides exhibit potent stereospecific antiangiogenic activity by enhancing von Hippel-Lindau protein (pVHL)-associated proteasomal degradation of hypoxia-inducible factor (HIF)-1α. This study expands the functional repertoire of ThiF-like enzymes and establishes a new conceptual framework for stereochemical diversification in bacterial metabolism, connecting microbial scalemization with the regulation of host hypoxia signaling.",
+      "title": "Revisiting the Biosynthetic Cyclization of Indole Sesquiterpene Alkaloids: Proposal of a Spiro -Indolenine Pathway and Synthesis of Prelecanindole",
+      "abstract": "Abstract Indole sesquiterpene and indole diterpene alkaloids constitute a distinctive class of natural products characterized by complex polycyclic ring architectures and diverse potent biological activities. In indole sesquiterpenes, the characteristic indole-containing pentacyclic skeleton is biosynthesized from 3-farnesylindole through epoxidation followed by a sequential cationic cyclization. Although the cyclization enzyme has been identified, the details of its cyclization mechanism remain unclear. Here, we propose a new biosynthetic mechanism involving a spiro-indoleninium intermediate, which contrasts with the long-standing mechanism proposed in the 1970s that proceeds via a tertiary-to-secondary carbocation rearrangement. We demonstrated the feasibility of this new mechanism by means of density functional theory (DFT) calculations, which do not support the conventional mechanism and also by chemical emulation: the putative spiro-indolenine intermediate was synthesized from two fragments through stereoselective cyclopropanation as a key reaction and subsequently converted to prelecanindole, a common biosynthetic intermediate of indole sesquiterpene alkaloids, under mild acidic conditions.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
       "score": 78,
-      "date": "2026-11-18",
-      "authors": "Gyu Sung Lee · Kunwoo Lee · Su Jung Hwang",
-      "url": "https://doi.org/10.1021/jacs.6c17182",
-      "doi": "10.1021/jacs.6c17182"
+      "date": "2026-11-26",
+      "authors": "Wataru Saito · Aya Takemoto · Yoko Kobayashi",
+      "url": "https://doi.org/10.1021/jacs.6c14769",
+      "doi": "10.1021/jacs.6c14769"
     },
     {
-      "id": "crossref-1433-7851-76",
-      "journal": "Angewandte Chemie",
-      "title": "Hijacking Prenyltransferases and Terpene Synthases for the Enzymatic Synthesis of Non‐natural C 19 , C 24 , and C 29 Terpenoids",
-      "abstract": "ABSTRACT The terpenoid substrate analog 14‐ nor ‐farnesyl pyrophosphate (14‐ nor ‐FPP), lacking the methyl group Me14, was synthesized and enzymatically elongated to 18‐ nor ‐geranylgeranyl pyrophosphate (18‐ nor ‐GGPP) and 22‐ nor ‐geranylfarnesyl pyrophosphate (22‐ nor ‐GFPP) by GGPP synthase (GGPPS) and GFPP synthase (GFPPS), respectively. Downstream conversion with 20 diterpene synthases (DTSs) and 10 sesterterpene synthases (StTSs) yielded in total 24 new compounds. Surprisingly, in two cases the substrate analogs were converted by GGPPS and a DTS into nor ‐sesterterpenes (C 24 ), while one combination of GFPPS and a StTS yielded a nor ‐triterpene (C 29 ), demonstrating that the lack of just one carbon allows for extension with one more terpene unit than expected, in contrast to the strict product selectivity observed for GGPPS and GFPPS with normal FPP. For certain enzyme‐substrate pairings, the altered reactivity caused by the absence of Me14 unveiled reaction pathways toward di‐ and sesterterpenes with unique frameworks, for which the mechanisms were investigated through DFT calculations. Absolute configurations of the obtained compounds were determined through chemical correlation with stereoselectively deuterated precursors or through a comparison of optical rotations to those of structurally related natural products containing Me18/Me22.",
-      "topic": "molecule",
-      "topicLabel": "Molecular synthesis",
-      "score": 78,
-      "date": "2026-11-17",
-      "authors": "Kizerbo A. Taizoumbe · Bernd Goldfuss · Jeroen S. Dickschat",
-      "url": "https://doi.org/10.1002/anie.6338076",
-      "doi": "10.1002/anie.6338076"
-    },
-    {
-      "id": "crossref-0021-9258-98",
-      "journal": "Journal of Biological Chemistry",
-      "title": "Functional differences of two homologous enzymes for LacdiNAc biosynthesis: B4GALNT3 and B4GALNT4",
-      "abstract": "Publisher record available. Open the article page for the full abstract.",
-      "topic": "molecule",
-      "topicLabel": "Molecular synthesis",
-      "score": 78,
-      "date": "2026-11",
-      "authors": "Yuko Tokoro · Takahiro Yamasaki · Yuichi Abe",
-      "url": "https://doi.org/10.1016/j.jbc.2026.113729",
-      "doi": "10.1016/j.jbc.2026.113729"
-    },
-    {
-      "id": "crossref-1755-4330-49",
+      "id": "crossref-1755-4330-58",
       "journal": "Nature Chemistry",
       "title": "De novo synthesis of threofuranoses via a triple-carbonylation cascade of aldehydes",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -133,7 +107,50 @@
       "authors": "Xiaotong Shen · Ruifang Nie · Wenjun Jiang",
       "url": "https://doi.org/10.1038/s41557-026-02258-8",
       "doi": "10.1038/s41557-026-02258-8"
+    },
+    {
+      "id": "crossref-1552-4450-12",
+      "journal": "Nature Chemical Biology",
+      "title": "Complete biosynthesis and production of paclitaxel in a plant host",
+      "abstract": "Publisher record available. Open the article page for the full abstract.",
+      "topic": "molecule",
+      "topicLabel": "Molecular synthesis",
+      "score": 75,
+      "date": "2026-11-23",
+      "authors": "Feiyan Liang · Zhen Fan · Aikaterini Koutsaviti",
+      "url": "https://doi.org/10.1038/s41589-026-02376-x",
+      "doi": "10.1038/s41589-026-02376-x"
+    },
+    {
+      "id": "crossref-0305-1048-37",
+      "journal": "Nucleic Acids Research",
+      "title": "BGC Atlas v2: biosynthetic gene clusters with taxonomic and environmental context at scale",
+      "abstract": "Abstract Genomic and metagenomic studies have revealed that microbes have the capacity to produce an enormous diversity of secondary metabolites. These compounds play important roles in microbial interactions and are also a major source of medicines and other useful natural products, yet only a small fraction of this biosynthetic potential has been experimentally characterized. BGC Atlas was developed to explore this largely uncharacterized diversity by placing biosynthetic gene clusters (BGCs) into genomic and environmental context. Here, we present BGC Atlas v2, which expands the collection more than eight-fold to &amp;gt;16 million predicted BGCs and extends it from metagenomic assemblies to metagenome-assembled genomes, single-amplified genomes, and isolate genomes. The new release provides taxonomic assignments for nearly all BGCs, harmonized environmental metadata, nested searches across biosynthetic, taxonomic, environmental and geographic properties, and protein-sequence searches against BGC-encoded genes. Its scale also reveals how much bacterial and archaeal biosynthetic diversity remains unexplored. By connecting pathways to related families, organisms, and environments, BGC Atlas v2 supports natural-product discovery and investigations of prokaryotic biosynthetic diversity across taxa and ecosystems. BGC Atlas v2 is freely available at https://bgc-atlas.ziemertlab.com/.",
+      "topic": "molecule",
+      "topicLabel": "Molecular synthesis",
+      "score": 75,
+      "date": "2026-11-23",
+      "authors": "Caner Bağcı · Alec Talamás-Tanner · Nadine Ziemert",
+      "url": "https://doi.org/10.1093/nar/gkag1174",
+      "doi": "10.1093/nar/gkag1174"
     }
   ],
-  "preprints": []
+  "preprints": [
+    {
+      "num": "01",
+      "title": "The gut microbiome of infants with hypoplastic left heart syndrome is enriched in pathobionts and exhibits altered responses to nutritional intervention",
+      "meta": "bioRxiv · 2026-08-02",
+      "topic": "molecule",
+      "url": "https://doi.org/10.64898/2026.07.29.740758",
+      "doi": "10.64898/2026.07.29.740758"
+    },
+    {
+      "num": "02",
+      "title": "Genome-wide analysis reveals the importance of histone acetyltransferase Esa1 in transcriptional regulation during nitrogen starvation",
+      "meta": "bioRxiv · 2026-08-02",
+      "topic": "rna",
+      "url": "https://doi.org/10.64898/2026.07.29.741553",
+      "doi": "10.64898/2026.07.29.741553"
+    }
+  ]
 }
