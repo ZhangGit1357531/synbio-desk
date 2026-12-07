@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-11-30T09:54:10.143Z",
+  "generatedAt": "2026-12-07T09:54:11.527Z",
   "source": "Crossref + bioRxiv public APIs",
   "verified": true,
-  "rejectedSources": [],
+  "rejectedSources": [
+    "Nature Communications",
+    "Nature Chemistry"
+  ],
   "articles": [
     {
-      "id": "crossref-1552-4450-70",
+      "id": "crossref-0305-1048-53",
+      "journal": "Nucleic Acids Research",
+      "title": "Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2, 6-diaminopurine biosynthesis pathway",
+      "abstract": "Abstract Advances in next-generation sequencing and bioinformatics have expanded the potential of metagenomic studies, particularly for unculturable organisms such as phages with heavily modified genomes. In the evolutionary arms race between phages and their hosts, some phages develop a strategy to fully modify their DNAs to evade host-encoded antiphage defenses. Here, we developed a restriction-enzyme based method to selectively enrich all phages containing 2, 6-diaminopurine (dZ) directly from metagenomic DNA extracted from environmental samples. Applying our previously established metagenomic genome-phenome association pipeline, we identified 116 protein domains significantly associated with our enzymatic selection. The top candidate domains fully recapitulated the phage-encoded dZ biosynthetic pathway. Additionally, we identified and validated two novel DNA polymerases with enhanced dZ incorporation activity through preference for dZTP over dATP. These polymerases also show preferred activity on dZ- over dA-containing templates. Nucleoside 2-deoxyribosyltransferase domain was also found to be associated with the dZ biosynthetic pathway and purified enzymes exhibit substrate specificity favoring formation of dZ nucleoside and nucleotide phosphates. Collectively, these findings refine current models of the dZ biosynthesis pathway, potentially reveal previously unrecognized enzymatic components, and expand the understanding of phage biology with implications for synthetic biology and DNA engineering.",
+      "topic": "molecule",
+      "topicLabel": "Molecular synthesis",
+      "score": 87,
+      "date": "2026-11-23",
+      "authors": "Weiwei Yang · Shuang-yong Xu · Yan-Jiun Lee",
+      "url": "https://doi.org/10.1093/nar/gkag1293",
+      "doi": "10.1093/nar/gkag1293"
+    },
+    {
+      "id": "crossref-1552-4450-78",
       "journal": "Nature Chemical Biology",
       "title": "Biosynthetic allene and alkyne formation by enzymatic prenyl demethylation",
       "abstract": "Abstract Allenes and alkynes are versatile functional groups in chemical biology and drug discovery. However, how nature biosynthetically installs them in natural products, especially allenes, remains poorly understood. Here we uncovered that allenes and alkynes can be formed enzymatically through oxidative C( sp 2 )-demethylation of the common five-carbon prenyl group. Two fungal cytochrome P450 monooxygenases, PpnB and NseB, from the penipratynolene and sinuxylamide biosynthetic pathways, respectively, were shown to catalyze oxidative removal of a C( sp 2 )-methyl group in O -prenyl l -tyrosine to afford O -homoallenyl l -tyrosine and O -but-2-ynyl l -tyrosine, respectively. Combining density functional theory calculations and biochemical assays with isotopically labeled substrates, a mechanism involving selective C–C bond cleavage followed by product-determining hydrogen atom abstraction is presented. An additional P450 enzyme from the penipratynolene pathway, PpnD, acts as an oxidative isomerase that converts the four-carbon terminal allene into a terminal alkyne. This sophisticated enzymatic editing strategy to install allene and alkyne expands the catalytic repertoire of P450 enzymes.",
@@ -18,46 +34,59 @@
       "doi": "10.1038/s41589-026-02323-w"
     },
     {
-      "id": "crossref-2041-1723-21",
-      "journal": "Nature Communications",
-      "title": "Crystal structures of tetraketide synthase reveal the mechanistic basis for partitioning products in cannabinoid biosynthesis",
-      "abstract": "Abstract Tetraketide synthase (TKS), a plant type III polyketide synthase, catalyzes the iterative condensation of hexanoyl-CoA and three malonyl-CoAs to generate a linear tetraketide-CoA that is cyclized to olivetolic acid (OA), an essential intermediate in cannabinoid biosynthesis. TKS also produces abundant tri- and tetraketide lactones that divert flux from OA. Here, we report crystal structures of TKS in complex with mono-, di-, tri-, and tetraketide intermediates that reflect relevant catalytic states in substrate loading, chain elongation, and cyclization. Met187 acts as a dynamic steric gate governing substrate tolerance and elongation, while adjacent residues maintain intermediates in an extended, linear conformation. Ser332-mediated interactions promote lactonization through C5-O-C1 ring closure, implicating lactonization as an enzyme-controlled process. Recapture-versus-release of the tetraketide intermediate determines whether linear or cyclized products are formed. These findings establish a framework for engineering TKS variants with improved OA production and advance chemoenzymatic methods for producing cannabinoids and structurally diverse polyketides.",
+      "id": "crossref-0002-7863-12",
+      "journal": "JACS",
+      "title": "Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes",
+      "abstract": "Abstract Catalytic asymmetric dearomatization provides a powerful strategy for converting readily available aromatic feedstocks into valuable three-dimensional molecular scaffolds. Despite substantial advances over the past several decades, general methods for catalytic asymmetric dearomatization of electrophilic arenes, particularly nonheterocyclic substrates with high aromatic stabilization energies, remain a challenging task. Here, we report the use of a hydrogen atom transfer mechanism for biocatalytic radical dearomatization of electron-deficient arenes. Repurposing and directed evolution of our previously developed P450 halogen atom transferases furnished hydrogen atom transfer dearomatases that catalyze the stereoselective dearomatization of a range of electrophilic arenes, including electron-deficient indoles, pyrroles, and simple benzene derivatives. These evolved biocatalysts facilitated both diastereodivergent and enantiodivergent radical dearomatization, providing access to fused and spirocyclic chiral scaffolds bearing challenging quaternary and/or contiguous stereocenters. Computational and experimental studies revealed that a strategically positioned active-site lysine residue enables enzyme-controlled proton transfer against the intrinsic thermodynamic stereopreference, allowing catalyst-controlled reversal of diastereoselectivity from a common radical intermediate. Importantly, the evolved dearomatases efficiently transformed challenging arene substrates that proved recalcitrant under previously optimized Fe, Mn and Co-based metal-hydride hydrogen atom transfer conditions. Collectively, these results establish new-to-nature metalloredox biocatalysis as a powerful strategy for overcoming longstanding challenges in asymmetric radical catalysis.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
       "score": 81,
-      "date": "2026-11-27",
-      "authors": "Kristofer R. Gonzalez-DeWhitt · Cameron W. Flowers · Natalia Ermolova",
-      "url": "https://doi.org/10.1038/s41467-026-79495-5",
-      "doi": "10.1038/s41467-026-79495-5"
+      "date": "2026-12-4",
+      "authors": "Ken Lin · Pei-Pei Xie · Yu Tian",
+      "url": "https://doi.org/10.1021/jacs.6c15449",
+      "doi": "10.1021/jacs.6c15449"
     },
     {
-      "id": "crossref-0002-7863-90",
+      "id": "crossref-0002-7863-54",
       "journal": "JACS",
-      "title": "A Cryptic Cytochrome P450 Radical Cyclase Catalyzes Naphthalene-Ring Closure in Rifamycin Biosynthesis",
-      "abstract": "Abstract The enzymatic assembly of the 8-hydroxynaphthalene chromophore in rifamycins presents a classic biosynthetic paradox: the off-PKS precursor, prorifamycin A (1a), readily suffers nonenzymatic deoxygenative collapse in solution into the aberrant product 8-deoxynaphthoquinones. Here, using in cellulo genetic manipulation, stepwise pathway reconstitution, in vitro enzymatic assays, molecular docking, and DFT calculations, we identified Rif-Orf0 to be a cytochrome P450 radical cyclase. Rif-Orf0 converted 1a to the 8-hydroxy-7,8-dihydronaphthalenoid intermediate prorifamycin B (1b) through a low-barrier biradical cyclization, and the RifS/RifT dehydrogenase pair rapidly captured and oxidatively aromatized 1b to 34a-deoxyrifamycin W (2). This Rif-Orf0 and RifS/RifT enzymatic cascade outcompeted the spontaneous deoxygenative shunting that afforded 8-deoxynaphthalene-type rifamycins, thereby enforcing the production of 8-hydroxynaphthalenoid rifamycins. This study expanded the catalytic repertoire of cytochrome P450 enzymes and resolved a long-standing question in rifamycin biosynthesis by characterizing how tailoring enzymes canalized reactive intermediates from spontaneous reactions toward defined natural product architectures.",
+      "title": "A Versatile Cytochrome P450 Monooxygenase Enables Programmable Steroidal Hydroxylations and Concise Chemoenzymatic Synthesis of Cardiotonic Steroids",
+      "abstract": "Abstract Steroids represent a large class of small molecules in marketed drugs or clinical development candidates. Biocatalytic late-stage hydroxylation has emerged as a powerful tool to streamline the synthesis of oxygenated steroids or related natural products. Nevertheless, a single enzyme capable of executing multisite regioselective hydroxylation to boost synthetic efficiency remains considerably scarce. Herein, we report the identification of a versatile cytochrome P450 monooxygenase, CYP68J3_YNI, with high catalytic efficiency and notable promiscuity. This novel enzyme catalyzed programmable substrate-dependent mono-, di-, or trihydroxylation at the C15, C12, and C7 positions in a wide variety of 6/6/6/5-fused tetracyclic steroids, and enabled an efficient chemoenzymatic approach to collectively access six cardiotonic steroids, including digitoxigenin, bufalin, and the highly oxidized 12β-hydroxycinobufagin within 12 steps. This work expanded the scope of biocatalytic hydroxylation used in steroid scaffold manipulation and may offer a promising platform for hit identification or lead optimization in steroid drug discovery.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
       "score": 81,
-      "date": "2026-11-21",
-      "authors": "Feng Ye · Lingfei Hu · Meng Niu",
-      "url": "https://doi.org/10.1021/jacs.6c17690",
-      "doi": "10.1021/jacs.6c17690"
+      "date": "2026-12-2",
+      "authors": "Ming Gao · Guojuan Yi · Mengfei Long",
+      "url": "https://doi.org/10.1021/jacs.6c20478",
+      "doi": "10.1021/jacs.6c20478"
     },
     {
-      "id": "crossref-0002-7863-96",
+      "id": "crossref-0002-7863-68",
       "journal": "JACS",
-      "title": "Elucidation of the Final Step in the Biosynthesis of Bacillithiol Reveals tRNA-Dependent Ligation of Cysteine",
-      "abstract": "Abstract Bacillithiol is a physiologically significant low-molecular-weight thiol that contributes to the maintenance of redox homeostasis in most Gram-positive bacteria. While the biosynthesis of its sugar scaffold (GlcN-Mal) has been established, the final cysteine–transfer reaction remains unresolved. In this study, a chemical synthesis of bacillithiol and the GlcN-Mal intermediate is achieved in order to characterize the cysteine incorporation reaction catalyzed by BshC, which is encoded outside the bacillithiol biosynthetic gene cluster. Our results show that BshC requires cysteinyl-tRNA derived from the translational machinery to mediate amide bond formation with the sugar scaffold. In fact, BshC appears to be the first characterized enzyme that utilizes tRNA for carboxylate activation during amide bond ligation between the cysteinyl-tRNA electrophile and a nucleophilic substrate outside of ribosomal protein synthesis. Further analysis reveals that BshC exhibits selectivity with regard to both the stereochemistry of malate and the aminoacyl-tRNA donor, likely reflecting precise substrate binding and tRNA recognition. Collectively, this study completes the biosynthetic description of bacillithiol and reveals a rare tRNA-dependent amidation reaction in thiol metabolism that underpins bacterial redox homeostasis.",
-      "topic": "ligase",
-      "topicLabel": "RNA ligase",
+      "title": "Bacterial Biosynthesis of Azetidinium Betaines",
+      "abstract": "Abstract Betaines are zwitterionic natural products that serve as osmolytes, chaperones, antioxidants, and methyl donors across all domains of life. A broad range of amino acid betaines contain quaternary ammonium centers, formed by successive di- and trimethylation by dedicated S-adenosylmethionine (SAM)-dependent methyltransferases. Here, we describe the biosynthesis of a betaine class that arises through a different logic. In this pathway, four enzymes produce and conjugate decarboxylated SAM to an α-keto acid by stereospecific reductive amination, N-methylate the resulting opine-type intermediate, and cyclize the tertiary amine through nucleophilic attack at the sulfonium-adjacent γ-carbon to form a strained and polarized azetidinium ring. A crystal structure of the azetidinium-forming cyclase, in complex with a substrate analog, suggests that this SN2 reaction is induced by desolvation and proximity, rather than by acid/base catalysis. Despite a dense set of polar interactions to the substrate analog, the cyclase from Lihuaxuella thermophila is characterized by remarkable substrate promiscuity, producing azetidine and azetidinium derivatives with D- and L-configuration, with alanyl and glutamyl moieties and with substituted rings that give rise to stereogenic nitrogen centers. This substrate promiscuity, the modularity of the pathway, and the low sequence conservation of azetidinium-forming cyclases across Actinobacteria, Proteobacteria, and Firmicutes suggest that the capacity to produce azetidinium betaines may be of ancient origin, that it may give rise to a diverse set of metabolites, or both. The findings in this report set the stage to explore this diversity and study the biological function of azetidinium betaines.",
+      "topic": "molecule",
+      "topicLabel": "Molecular synthesis",
       "score": 81,
-      "date": "2026-11-21",
-      "authors": "Houyuan Zhao · Hung-wen Liu",
-      "url": "https://doi.org/10.1021/jacs.6c22378",
-      "doi": "10.1021/jacs.6c22378"
+      "date": "2026-12-1",
+      "authors": "Wen Wang · Iia Nonikashvili · Peer Lukat",
+      "url": "https://doi.org/10.1021/jacs.6c15273",
+      "doi": "10.1021/jacs.6c15273"
     },
     {
-      "id": "crossref-1552-4450-78",
+      "id": "crossref-0021-9258-78",
+      "journal": "Journal of Biological Chemistry",
+      "title": "Demand for de novo serine biosynthesis in Caenorhabditis elegans embryos is buffered by the glycine cleavage system and maternal diet",
+      "abstract": "Publisher record available. Open the article page for the full abstract.",
+      "topic": "molecule",
+      "topicLabel": "Molecular synthesis",
+      "score": 81,
+      "date": "2026-12",
+      "authors": "Joanna Zaino · Amanda Anderson · Omar Rachidi Alaoui",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113667",
+      "doi": "10.1016/j.jbc.2026.113667"
+    },
+    {
+      "id": "crossref-1552-4450-86",
       "journal": "Nature Chemical Biology",
       "title": "Pyridoxal-phosphate-dependent biosynthesis of aminovaleramide by AvaS in tRNA",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
@@ -70,87 +99,44 @@
       "doi": "10.1038/s41589-026-02303-0"
     },
     {
-      "id": "crossref-1755-4330-79",
-      "journal": "Nature Chemistry",
-      "title": "Nitrene generation and transfer for unnatural biosynthesis in living cells",
-      "abstract": "Abstract Synthetic biology has enabled the production of natural and unnatural products from inexpensive sustainable feedstocks. Yet, the scope of available products has been limited largely to compounds accessible from nature’s chemical reactions. Evolved enzymes can catalyse reactions of unnatural substrates or reactions not found in nature but often require the addition of synthetic reagents to purified enzymes or to resting cells containing those enzymes. Here we show that chemical reactions of metabolic intermediates produced intracellularly in living cells can include intermolecular nitrene transfers. The biosynthesis of N -acetoxyanilines, in combination with the generation and transfer of N -aryl nitrene intermediates from them catalysed by a cytochrome P450, generates amino alcohols, diamines, diarylamines and aminoalkyl arenes from simple carbon feedstocks. These products—common substructures of pharmaceuticals and agrochemicals—are challenging to synthesize by standard organic chemistry and were produced from inexpensive, renewable feedstocks. Evolution of the enzymes in this pathway showed that titres can be increased by engineering and that the products can be synthesized with high enantioselectivity.",
-      "topic": "molecule",
-      "topicLabel": "Molecular synthesis",
-      "score": 78,
-      "date": "2026-8-18",
-      "authors": "Isaac Donnell · Andrew Quest · Jeremy Tang",
-      "url": "https://doi.org/10.1038/s41557-026-02224-4",
-      "doi": "10.1038/s41557-026-02224-4"
-    },
-    {
-      "id": "crossref-0002-7863-32",
-      "journal": "JACS",
-      "title": "Revisiting the Biosynthetic Cyclization of Indole Sesquiterpene Alkaloids: Proposal of a Spiro -Indolenine Pathway and Synthesis of Prelecanindole",
-      "abstract": "Abstract Indole sesquiterpene and indole diterpene alkaloids constitute a distinctive class of natural products characterized by complex polycyclic ring architectures and diverse potent biological activities. In indole sesquiterpenes, the characteristic indole-containing pentacyclic skeleton is biosynthesized from 3-farnesylindole through epoxidation followed by a sequential cationic cyclization. Although the cyclization enzyme has been identified, the details of its cyclization mechanism remain unclear. Here, we propose a new biosynthetic mechanism involving a spiro-indoleninium intermediate, which contrasts with the long-standing mechanism proposed in the 1970s that proceeds via a tertiary-to-secondary carbocation rearrangement. We demonstrated the feasibility of this new mechanism by means of density functional theory (DFT) calculations, which do not support the conventional mechanism and also by chemical emulation: the putative spiro-indolenine intermediate was synthesized from two fragments through stereoselective cyclopropanation as a key reaction and subsequently converted to prelecanindole, a common biosynthetic intermediate of indole sesquiterpene alkaloids, under mild acidic conditions.",
-      "topic": "molecule",
-      "topicLabel": "Molecular synthesis",
-      "score": 78,
-      "date": "2026-11-26",
-      "authors": "Wataru Saito · Aya Takemoto · Yoko Kobayashi",
-      "url": "https://doi.org/10.1021/jacs.6c14769",
-      "doi": "10.1021/jacs.6c14769"
-    },
-    {
-      "id": "crossref-1755-4330-58",
-      "journal": "Nature Chemistry",
-      "title": "De novo synthesis of threofuranoses via a triple-carbonylation cascade of aldehydes",
+      "id": "crossref-0021-9258-81",
+      "journal": "Journal of Biological Chemistry",
+      "title": "Functional differences of two homologous enzymes for LacdiNAc biosynthesis: B4GALNT3 and B4GALNT4",
       "abstract": "Publisher record available. Open the article page for the full abstract.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
-      "score": 75,
-      "date": "2026-9-22",
-      "authors": "Xiaotong Shen · Ruifang Nie · Wenjun Jiang",
-      "url": "https://doi.org/10.1038/s41557-026-02258-8",
-      "doi": "10.1038/s41557-026-02258-8"
+      "score": 78,
+      "date": "2026-12",
+      "authors": "Yuko Tokoro · Takahiro Yamasaki · Yuichi Abe",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113729",
+      "doi": "10.1016/j.jbc.2026.113729"
     },
     {
-      "id": "crossref-1552-4450-12",
-      "journal": "Nature Chemical Biology",
-      "title": "Complete biosynthesis and production of paclitaxel in a plant host",
-      "abstract": "Publisher record available. Open the article page for the full abstract.",
+      "id": "crossref-1433-7851-73",
+      "journal": "Angewandte Chemie",
+      "title": "Modular Chemoenzymatic Synthesis of 6‐ O ‐Acylated Bioorthogonal Hexosamine Reporters",
+      "abstract": "ABSTRACT Bioorthogonal monosaccharide reporters are powerful tools for probing cellular glycosylation, yet their synthesis remains challenging due to the regioselective functionalization of multiple hydroxyl groups. Herein, we develop a modular chemoenzymatic strategy for accessing 6‐ O ‐acylated hexosamine reporters. Subtilisin Carlsberg catalyzes highly regioselective C6 acylation across diverse hexosamine scaffolds, N ‐acyl substituents, and acyl‐chain lengths, with molecular dynamics simulations suggesting preferential C6 hydroxyl positioning within the catalytic pocket. Integrating this transformation with enzymatic N ‐azidoacetylation and epimerization enables the synthesis of three classes of 6‐ O ‐hexanoylated azidosugars from glucosamine in 35%–56% overall isolated yields. The resulting reporters support efficient metabolic glycan labeling with favorable cellular tolerance and reduced thiol‐associated background under the conditions examined. Coupling these probes with click‐based enrichment and intact glycopeptide mass spectrometry further expands the detection of reporter‐labeled glycosylation sites and sialylated glycoforms. This work establishes a modular biocatalytic approach connecting regioselective carbohydrate synthesis with metabolic glycan engineering and site‐resolved chemical glycoproteomics.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
-      "score": 75,
-      "date": "2026-11-23",
-      "authors": "Feiyan Liang · Zhen Fan · Aikaterini Koutsaviti",
-      "url": "https://doi.org/10.1038/s41589-026-02376-x",
-      "doi": "10.1038/s41589-026-02376-x"
+      "score": 78,
+      "date": "2026-11-30",
+      "authors": "Yi Man · Qijie Zou · Wenhao Hu",
+      "url": "https://doi.org/10.1002/anie.2059821",
+      "doi": "10.1002/anie.2059821"
     },
     {
-      "id": "crossref-0305-1048-37",
+      "id": "crossref-0305-1048-71",
       "journal": "Nucleic Acids Research",
-      "title": "BGC Atlas v2: biosynthetic gene clusters with taxonomic and environmental context at scale",
-      "abstract": "Abstract Genomic and metagenomic studies have revealed that microbes have the capacity to produce an enormous diversity of secondary metabolites. These compounds play important roles in microbial interactions and are also a major source of medicines and other useful natural products, yet only a small fraction of this biosynthetic potential has been experimentally characterized. BGC Atlas was developed to explore this largely uncharacterized diversity by placing biosynthetic gene clusters (BGCs) into genomic and environmental context. Here, we present BGC Atlas v2, which expands the collection more than eight-fold to &amp;gt;16 million predicted BGCs and extends it from metagenomic assemblies to metagenome-assembled genomes, single-amplified genomes, and isolate genomes. The new release provides taxonomic assignments for nearly all BGCs, harmonized environmental metadata, nested searches across biosynthetic, taxonomic, environmental and geographic properties, and protein-sequence searches against BGC-encoded genes. Its scale also reveals how much bacterial and archaeal biosynthetic diversity remains unexplored. By connecting pathways to related families, organisms, and environments, BGC Atlas v2 supports natural-product discovery and investigations of prokaryotic biosynthetic diversity across taxa and ecosystems. BGC Atlas v2 is freely available at https://bgc-atlas.ziemertlab.com/.",
+      "title": "Structural and functional characterization of the monomeric Zn2Cys6 transcription factor GliZ from gliotoxin biosynthesis",
+      "abstract": "Abstract The opportunistic, human pathogenic fungus Aspergillus fumigatus produces numerous virulence factors, including the epipolythiodioxopiperazine gliotoxin. The genes required for gliotoxin biosynthesis are encoded in the gli cluster, and their expression is controlled by nutrients and transcriptional regulators. One of these regulators is GliZ, a Zn2Cys6 factor that induces gli genes by recognizing CGG triplets in their promoters. We here validated putative GliZ binding sites in the gli cluster using biochemical and structural techniques. The results show that GliZ targets both DNA major and minor grooves, and acts as a monomer with high affinity, a feature that distinguishes it from many related transcription factors. Mutagenesis of CGG triplets in vitro and in vivo, along with analysis of transcript and gliotoxin levels in wild-type and mutant A. fumigatus strains, identified relevant binding motifs and an essential cysteine cluster in the trans-activation domain of GliZ that could serve a regulatory function by binding zinc and potentially dithiol-gliotoxin. Altogether, this work positions GliZ as a unique member of the large Zn2Cys6 transcription factor family.",
       "topic": "molecule",
       "topicLabel": "Molecular synthesis",
-      "score": 75,
+      "score": 78,
       "date": "2026-11-23",
-      "authors": "Caner Bağcı · Alec Talamás-Tanner · Nadine Ziemert",
-      "url": "https://doi.org/10.1093/nar/gkag1174",
-      "doi": "10.1093/nar/gkag1174"
+      "authors": "Philip Troycke · Jinxiao Zhang · Peter Hortschansky",
+      "url": "https://doi.org/10.1093/nar/gkag1282",
+      "doi": "10.1093/nar/gkag1282"
     }
   ],
-  "preprints": [
-    {
-      "num": "01",
-      "title": "The gut microbiome of infants with hypoplastic left heart syndrome is enriched in pathobionts and exhibits altered responses to nutritional intervention",
-      "meta": "bioRxiv · 2026-08-02",
-      "topic": "molecule",
-      "url": "https://doi.org/10.64898/2026.07.29.740758",
-      "doi": "10.64898/2026.07.29.740758"
-    },
-    {
-      "num": "02",
-      "title": "Genome-wide analysis reveals the importance of histone acetyltransferase Esa1 in transcriptional regulation during nitrogen starvation",
-      "meta": "bioRxiv · 2026-08-02",
-      "topic": "rna",
-      "url": "https://doi.org/10.64898/2026.07.29.741553",
-      "doi": "10.64898/2026.07.29.741553"
-    }
-  ]
+  "preprints": []
 }
